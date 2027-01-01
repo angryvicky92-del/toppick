@@ -1,7 +1,7 @@
 [
   {
     "keyword": "아르테미스 2호 지구 귀환",
-    "timestamp": "2027-01-01T09:09:46.319799",
+    "timestamp": "2027-01-01T17:52:51.740082",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -37,16 +37,16 @@
         "source": "dcinside.com"
       },
       {
-        "title": "애들아 아르테미스2호 귀환 라이브나 보자 - 커피 마이너 갤러리",
-        "link": "https://m.dcinside.com/board/coffee/563505",
-        "snippet": "<strong>NASA’s Artemis II Crew Comes Home</strong> (Official Broadcast) · 야간 모드를 이용해 보세요 · 즐겨찾는…",
-        "source": "dcinside.com"
-      },
-      {
         "title": "웹진 인벤 : 달 뒷면까지 보고 지구로 귀환중인 아르테미스 2호 - 오픈이슈갤러리 - 웹진 인벤",
         "link": "https://www.inven.co.kr/board/webzine/2097/2643225",
         "snippet": "슬기로움 2026-04-07 21:28 조회: 1,361 추천: 0 [이슈] 목록 | 댓글(5) <strong>달 뒷면까지 보고 지구로 귀환중인 아르테미스 2호</strong>…",
         "source": "inven.co.kr"
+      },
+      {
+        "title": "애들아 아르테미스2호 귀환 라이브나 보자 - 커피 마이너 갤러리",
+        "link": "https://m.dcinside.com/board/coffee/563505",
+        "snippet": "<strong>NASA’s Artemis II Crew Comes Home</strong> (Official Broadcast) · 야간 모드를 이용해 보세요 · 즐겨찾는…",
+        "source": "dcinside.com"
       },
       {
         "title": "[속보] 달 우주인 4명 지구 귀환 성공 ㄷㄷㄷㄷ - 포텐 터짐 화제순 - 에펨코리아",
@@ -55,16 +55,16 @@
         "source": "fmkorea.com"
       },
       {
-        "title": "근데 이효리전남친들 보면 다 개인주의성향 - 201707~202102 기타 국내 드라마 갤러리",
-        "link": "https://gall.dcinside.com/board/view/?id=drama_new2&no=13008093",
-        "snippet": "…우주비행사들 탐사선에서 꺼내는중주황색 옷이 비행사들임4명 무사히 도착- ‘<strong>아르테미스 2호’ 지구 귀환…미국</strong> 샌디에이고 인근 바다에 착수",
-        "source": "dcinside.com"
-      },
-      {
         "title": "[속보] NASA 54년만에 '달 유인 우주선' 발사 ㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷ - 포텐 터짐 최신순 - 에펨코리아",
         "link": "https://www.fmkorea.com/best/9661906524",
         "snippet": "달 착륙은 2028년 <strong>아르테미스</strong> 4호에서 할 예정 · 에펨코리아 - 유머, 축구, 인터넷 방송, 게임, 풋볼매니저 종합 커뮤니티",
         "source": "fmkorea.com"
+      },
+      {
+        "title": "근데 이효리전남친들 보면 다 개인주의성향 - 201707~202102 기타 국내 드라마 갤러리",
+        "link": "https://gall.dcinside.com/board/view/?id=drama_new2&no=13008093",
+        "snippet": "…우주비행사들 탐사선에서 꺼내는중주황색 옷이 비행사들임4명 무사히 도착- ‘<strong>아르테미스 2호’ 지구 귀환…미국</strong> 샌디에이고 인근 바다에 착수",
+        "source": "dcinside.com"
       },
       {
         "title": "아르테미스 2호 미션에서 촬영한 사진들 - 포텐 터짐 최신순 - 에펨코리아",
@@ -76,7 +76,7 @@
   },
   {
     "keyword": "고유가 지원금",
-    "timestamp": "2027-01-01T09:09:48.690563",
+    "timestamp": "2027-01-01T17:52:54.325058",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -94,16 +94,16 @@
         "source": "dcinside.com"
       },
       {
-        "title": "“내가 상위 30%라고?”…고유가 지원금 지급기준 불만 속출 - 포텐 터짐 최신순 - 에펨코리아",
-        "link": "https://www.fmkorea.com/best/9873882016",
-        "snippet": "<strong>개인 소득이 아닌 ‘가구 단위’로 심사하고, 지급 기준이 특정 시점인 ‘3월 건강보험료’로 한정되는</strong> 등 지난 정책들에 비해 지원 문턱이 대폭 높아지면서…",
-        "source": "fmkorea.com"
-      },
-      {
         "title": "고유가 피해 지원금 - 보배드림 유머게시판",
         "link": "https://m.bobaedream.co.kr/board/bbs_view/strange/6900826",
         "snippet": "<strong>국민 70%를 대상으로 1인당 10만 원에서</strong> <strong>최대 60만 원까지 지급되는 &#x27;고유가 피해지원금</strong>&#x27; 신청이 오는 27일부터 시작된다.",
         "source": "bobaedream.co.kr"
+      },
+      {
+        "title": "“내가 상위 30%라고?”…고유가 지원금 지급기준 불만 속출 - 포텐 터짐 최신순 - 에펨코리아",
+        "link": "https://www.fmkorea.com/best/9873882016",
+        "snippet": "<strong>개인 소득이 아닌 ‘가구 단위’로 심사하고, 지급 기준이 특정 시점인 ‘3월 건강보험료’로 한정되는</strong> 등 지난 정책들에 비해 지원 문턱이 대폭 높아지면서…",
+        "source": "fmkorea.com"
       },
       {
         "title": "고유가 지원금 294만명 신청…경남·강원·경기만 90% 밑돌아 - 뽐뿌:사회뉴스",
@@ -112,16 +112,16 @@
         "source": "ppomppu.co.kr"
       },
       {
-        "title": "고유가 지원금 완벽 정리 (+ 대상·금액·신청방법·사용처) - 수영-일반 마이너 갤러리",
-        "link": "https://gall.dcinside.com/mgallery/board/view/?id=swimangel&no=62",
-        "snippet": "고유가 피해지원금 완벽 정리 (+ 대상·금액·신청방법·사용처)✓ 결론 <strong>요약2026년 고유가 피해지원금 1차 신청은 4월 27일부터 시작대상은</strong>…",
-        "source": "dcinside.com"
-      },
-      {
         "title": "국민 70% 대상 '고유가 피해지원금' 2차 지급 신청, 18일 개시 - 뽐뿌:사회뉴스",
         "link": "https://m.ppomppu.co.kr/new/bbs_view.php?id=news_society&no=501030&page=832",
         "snippet": "…금액은 지방 우대 원칙에 따라 <strong>지역별로 수도권 10만원, 비수도권 15만원, 인구감소지역 우대지원지역 20만원, 인구감소지역 특별지원지역</strong>…",
         "source": "ppomppu.co.kr"
+      },
+      {
+        "title": "고유가 지원금 완벽 정리 (+ 대상·금액·신청방법·사용처) - 수영-일반 마이너 갤러리",
+        "link": "https://gall.dcinside.com/mgallery/board/view/?id=swimangel&no=62",
+        "snippet": "고유가 피해지원금 완벽 정리 (+ 대상·금액·신청방법·사용처)✓ 결론 <strong>요약2026년 고유가 피해지원금 1차 신청은 4월 27일부터 시작대상은</strong>…",
+        "source": "dcinside.com"
       },
       {
         "title": "'고유가 지원금' 2차 신청률 60% 돌파…1·2차 누적 4조3817억 지급 - 뽐뿌:사회뉴스",
@@ -151,7 +151,7 @@
   },
   {
     "keyword": "아이유 변우석",
-    "timestamp": "2027-01-01T09:09:51.052452",
+    "timestamp": "2027-01-01T17:52:56.886382",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -205,10 +205,10 @@
         "source": "theqoo.net"
       },
       {
-        "title": "[공식] 아이유, 변우석 공식 사과문 - 실시간 베스트 갤러리",
-        "link": "https://gall.dcinside.com/board/view/?id=dcbest&no=430177",
-        "snippet": "…내 잘못“ 울먹거려- 관련게시물 : &#x27;대군부인&#x27; 역사 왜곡 논란에도 판매 강행…후속 조치 통해 불편최소화- <strong>변우석 사과문</strong>- &#x27;21세기 대군부",
-        "source": "dcinside.com"
+        "title": "더쿠 - \"우리 스타된다고\"..자만한 '대군부인', 아이유·변우석 역사왜곡 예고된 참사였다 [Oh!쎈 초점]",
+        "link": "https://theqoo.net/square/4208699168",
+        "snippet": "&#x27;조선구마사&#x27;는 단 2회 만에 문제가 불거져 편성 취소 및 모든 회차가 폐기됐고, MBC &#x27;21세기 대군부인&#x27;은 <strong>아이유·변우석이 사과했지만</strong> 일부에서는 모든 분량을 폐기해야 된다는 목소리도 나오고 있다.",
+        "source": "theqoo.net"
       },
       {
         "title": "더쿠 - [단독] 아이유♥변우석, 유재석 만난다..드디어 '핑계고' 출연 성사",
@@ -217,16 +217,16 @@
         "source": "theqoo.net"
       },
       {
-        "title": "더쿠 - \"우리 스타된다고\"..자만한 '대군부인', 아이유·변우석 역사왜곡 예고된 참사였다 [Oh!쎈 초점]",
-        "link": "https://theqoo.net/square/4208699168",
-        "snippet": "&#x27;조선구마사&#x27;는 단 2회 만에 문제가 불거져 편성 취소 및 모든 회차가 폐기됐고, MBC &#x27;21세기 대군부인&#x27;은 <strong>아이유·변우석이 사과했지만</strong> 일부에서는 모든 분량을 폐기해야 된다는 목소리도 나오고 있다.",
-        "source": "theqoo.net"
+        "title": "[공식] 아이유, 변우석 공식 사과문 - 실시간 베스트 갤러리",
+        "link": "https://gall.dcinside.com/board/view/?id=dcbest&no=430177",
+        "snippet": "…내 잘못“ 울먹거려- 관련게시물 : &#x27;대군부인&#x27; 역사 왜곡 논란에도 판매 강행…후속 조치 통해 불편최소화- <strong>변우석 사과문</strong>- &#x27;21세기 대군부",
+        "source": "dcinside.com"
       }
     ]
   },
   {
     "keyword": "이정후 첫 홈런",
-    "timestamp": "2027-01-01T09:09:53.448785",
+    "timestamp": "2027-01-01T17:52:59.491921",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -274,14 +274,20 @@
         "source": "fmkorea.com"
       },
       {
+        "title": "현지중계) 정신줄을 놓아버린 테오스카의 수비에 터진 이정후의 인사이드더파크 홈런! - 포텐 터짐 최신순 - 에펨코리아",
+        "link": "https://www.fmkorea.com/best/9828354107",
+        "snippet": "…정신줄을 놓아버린 테오스카의 수비에 터진 <strong>이정후의 인사이드더파크 홈런</strong>! 야구 - 경기영상/사진 2026.05.15 / 벨풍기강점기해방",
+        "source": "fmkorea.com"
+      },
+      {
         "title": "이정후 홈런!!! - 포텐 터짐 최신순 - 에펨코리아",
         "link": "https://www.fmkorea.com/best/8808423151",
         "snippet": "지금 보시믄 아시겠지마는 피챠가 실투를 뜬지쓰요 완즈히 가운데 몰리는 공을 놓치지 않고 갤대로 부드릅게 받아치는 모습을 볼 슈 있그든요 제가…",
         "source": "fmkorea.com"
       },
       {
-        "title": "현지중계) 정신줄을 놓아버린 테오스카의 수비에 터진 이정후의 인사이드더파크 홈런! - 포텐 터짐 최신순 - 에펨코리아",
-        "link": "https://www.fmkorea.com/best/9828354107",
+        "title": "이정후 동점 인사이드파크 홈런 ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ - 포텐 터짐 최신순 - 에펨코리아",
+        "link": "https://www.fmkorea.com/best/9828344085",
         "snippet": "…정신줄을 놓아버린 테오스카의 수비에 터진 <strong>이정후의 인사이드더파크 홈런</strong>! 야구 - 경기영상/사진 2026.05.15 / 벨풍기강점기해방",
         "source": "fmkorea.com"
       },
@@ -290,18 +296,12 @@
         "link": "https://www.fmkorea.com/best/9901887027",
         "snippet": "BEST [레벨:25] 노시환의홈런볼 2 시간 전 다들 좋은 아침입니다 오늘도 이정후가 안타를 쳤나요? 댓글로 가기 183",
         "source": "fmkorea.com"
-      },
-      {
-        "title": "이정후 투런 홈런!! gif : 클리앙",
-        "link": "https://www.clien.net/service/board/park/18976727",
-        "snippet": "<strong>이정후 이틀연속 홈런입니다</strong>. 여전히 바깥쪽 공 그리고 빠른직구 약점은 드러 내놓고 있습니다. 이정후 이틀연속 홈런입니다. 루까성은 오늘도 지속됩니다…",
-        "source": "clien.net"
       }
     ]
   },
   {
     "keyword": "세미파이브",
-    "timestamp": "2027-01-01T09:09:55.864371",
+    "timestamp": "2027-01-01T17:53:02.059258",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -319,16 +319,16 @@
         "source": "dcinside.com"
       },
       {
-        "title": "세미파이브 공모가 나왔네 - 공모주 청약 갤러리",
-        "link": "https://gall.dcinside.com/board/view/?id=gongmozoo&no=74001",
-        "snippet": "주관사 삼성증권청약일 18일 ~ 19일공모가 24,000원기관경쟁률 436.89:1의무보유확약 43.93%상장일 2025.12.29",
-        "source": "dcinside.com"
-      },
-      {
         "title": "세미파이브 eMRAM 기반 엣지 AI 반도체 상용화 추진",
         "link": "https://bbs.ruliweb.com/news/board/300010/read/2288757",
         "snippet": "삼성 8나노 eMRAM 공정 적용, 아시아 최초 상용 도입 2B 파라미터 온디바이스 추론 구현… AI PC·로봇 겨냥 ICY Tech PNM <strong>기술과 세미파이브 SoC 플랫폼 결합</strong>",
         "source": "ruliweb.com"
+      },
+      {
+        "title": "세미파이브 공모가 나왔네 - 공모주 청약 갤러리",
+        "link": "https://gall.dcinside.com/board/view/?id=gongmozoo&no=74001",
+        "snippet": "주관사 삼성증권청약일 18일 ~ 19일공모가 24,000원기관경쟁률 436.89:1의무보유확약 43.93%상장일 2025.12.29",
+        "source": "dcinside.com"
       },
       {
         "title": "삼성 파운드리 RISC-V 코어 칩 생산 나선다 : 클리앙",
@@ -338,8 +338,14 @@
       },
       {
         "title": "세미파이브 하이퍼엑셀 데이터센터용 AI 칩 양산삼성 4나노 첫 적용",
-        "link": "https://bbs.ruliweb.com/mobile/board/300010/read/2293871",
+        "link": "https://bbs.ruliweb.com/news/board/300010/read/2293871",
         "snippet": "500㎟ 대면적 빅다이 칩 완결형 턴키 공급",
+        "source": "ruliweb.com"
+      },
+      {
+        "title": "MYPI | 루리웹",
+        "link": "https://mypi.ruliweb.com/",
+        "snippet": "게이머를 위한 밝고, 활기찬 포털 커뮤니티 RULIWEB · 마이피 맞춤검색 공지 : CSS 수정으로 관리 모드 접근 못 하는 분들은 루리웹정보에 관리 모드…",
         "source": "ruliweb.com"
       },
       {
@@ -353,12 +359,6 @@
         "link": "https://www.clien.net/service/board/news/13712757",
         "snippet": "리스크파이브 체제를 주도하고 있는 반도체 스타트업(신생 벤처기업) 싸이파이브(SiFive)는 최근 한국지사를 별도 법인인 <strong>세미파이브(SemiFive)로 독립시켰다</strong>.",
         "source": "clien.net"
-      },
-      {
-        "title": "MYPI | 루리웹",
-        "link": "https://mypi.ruliweb.com/",
-        "snippet": "게이머를 위한 밝고, 활기찬 포털 커뮤니티 RULIWEB · 마이피 맞춤검색 공지 : CSS 수정으로 관리 모드 접근 못 하는 분들은 루리웹정보에 관리 모드…",
-        "source": "ruliweb.com"
       },
       {
         "title": "Smeb - 선수 정보 - 리그 오브 레전드 인벤",
@@ -376,7 +376,7 @@
   },
   {
     "keyword": "몬테네그로",
-    "timestamp": "2027-01-01T09:09:58.368661",
+    "timestamp": "2027-01-01T17:53:04.761934",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -451,7 +451,7 @@
   },
   {
     "keyword": "김민석 총리 국무회의",
-    "timestamp": "2027-01-01T09:10:00.737027",
+    "timestamp": "2027-01-01T17:53:07.422312",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -499,34 +499,34 @@
         "source": "clien.net"
       },
       {
+        "title": "김민석 총리 SNS 메시지 : 클리앙",
+        "link": "https://www.clien.net/service/board/park/19154639",
+        "snippet": "모두 참 험한 고개를 넘어왔습니다. <strong>오늘 국무회의에서 사법개혁 3법을 의결했습니다</strong>. 내란을 막아낸 국민들, 억울한 시간을 견뎌내온 관련자들, 연이은 제거시도를 이겨낸 대통령.",
+        "source": "clien.net"
+      },
+      {
         "title": "김민석 총리 진심 대인배시네요 : 클리앙",
         "link": "https://www.clien.net/service/board/park/19157271",
         "snippet": "김어준은 이번 사태를 계기로 뼈아픈 반성을 하기 바라네요. <strong>김민석</strong> 총리님께도 한계라는 게 있을 수 있으니까요.",
         "source": "clien.net"
       },
       {
+        "title": "탄핵 앞장서면 '공천 가점', 반대하면 '징계'…김민석의 마이웨이 - 종합 정보 게시판 | 루리웹",
+        "link": "https://m.ruliweb.com/pc/board/1005/read/3844605",
+        "snippet": "&#x27;공천권&#x27; 꺼내 단일대오 노리지만…與 내부는 불만·불안·불신 확산 &quot;탄핵 밀어붙이면서 소통하자 하니 메시지 충돌&quot;…흔들리는 리더십",
+        "source": "ruliweb.com"
+      },
+      {
         "title": "김민석 총리님이 총리직 사임 소감 올리셨네요 : 클리앙",
         "link": "https://www.clien.net/service/board/park/19204857",
         "snippet": "@그리움둘님 여당대표도 총리와 서울시장 못잖게 아니 그이상 더욱 중요한 자리죠.",
-        "source": "clien.net"
-      },
-      {
-        "title": "더쿠 - 인사 나누는 김민석 국무총리와 전현희 의원",
-        "link": "https://theqoo.net/politics/4221841619",
-        "snippet": "(서울=연합뉴스) 이지은 기자 = <strong>김민석</strong> 국무총리가 6·3 지방선거 사전투표 첫날인 29일 서울 영등포구 여의동 주민센터에 마련된 사전투표소에서 투표를 마친 뒤 투표소를 나서며 더불어민주당 전현희…",
-        "source": "theqoo.net"
-      },
-      {
-        "title": "김민석 총리 SNS 메시지 : 클리앙",
-        "link": "https://www.clien.net/service/board/park/19154639",
-        "snippet": "모두 참 험한 고개를 넘어왔습니다. <strong>오늘 국무회의에서 사법개혁 3법을 의결했습니다</strong>. 내란을 막아낸 국민들, 억울한 시간을 견뎌내온 관련자들, 연이은 제거시도를 이겨낸 대통령.",
         "source": "clien.net"
       }
     ]
   },
   {
     "keyword": "이스라엘 인권",
-    "timestamp": "2027-01-01T09:10:03.192548",
+    "timestamp": "2027-01-01T17:53:10.068859",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -556,16 +556,16 @@
         "source": "ruliweb.com"
       },
       {
-        "title": "이스라엘의 가장 큰 문제이자 희망",
-        "link": "https://bbs.ruliweb.com/community/board/300143/read/74638347",
-        "snippet": "하레디 Haredi <strong>이스라엘의 인구비율중 약 14 3 를 차지하는 극유대교주의 파벌</strong> 이들은 아래와 같은 특징을 가지고 있다 1 누가봐도…",
-        "source": "ruliweb.com"
-      },
-      {
         "title": "피난민 구역에도 총격 퍼붓는 이스라엘…일본, 자산동결 등 독자 제재 추진 | 프레시안",
         "link": "https://issuefeed.dcinside.com/content/1116474",
         "snippet": "이후 이스라엘군은 공습 및 전차 부대를 진격시켜 공격에 나섰는데, 팔레스타인 보건부에 따르면 이 공격으로 <strong>여성과 어린이를 포함 최소 70명이 사망하고 200명이 부상을 입었다</strong>.",
         "source": "dcinside.com"
+      },
+      {
+        "title": "이스라엘의 가장 큰 문제이자 희망",
+        "link": "https://bbs.ruliweb.com/community/board/300143/read/74638347",
+        "snippet": "하레디 Haredi <strong>이스라엘의 인구비율중 약 14 3 를 차지하는 극유대교주의 파벌</strong> 이들은 아래와 같은 특징을 가지고 있다 1 누가봐도…",
+        "source": "ruliweb.com"
       },
       {
         "title": "싱글벙글 발등에 불 떨어진 이스라엘 근황 - 실시간 베스트 갤러리",
@@ -574,16 +574,16 @@
         "source": "dcinside.com"
       },
       {
-        "title": "심리적으로 점점 무너지고 있는 이스라엘 사회 - 포텐 터짐 최신순 - 에펨코리아",
-        "link": "https://www.fmkorea.com/best/10056730077",
-        "snippet": "지난 3년 동안 약 6,400명에서 69,000명 이상으로 10배이상 폭증함. <strong>이스라엘</strong> 사회 전반에 걸쳐 심리적 붕괴가 일어나고 있으며, 장기화된…",
-        "source": "fmkorea.com"
-      },
-      {
         "title": "청와대 이스라엘 인권 침해 책임 유엔 결의안 기권에",
         "link": "https://bbs.ruliweb.com/community/board/300018/read/3733786",
         "snippet": "개발바닥 빛바라기 (79858) (IP보기클릭)211.34.***.*** · BEST 준비는되었다 <strong>유엔 결의안 채택 : 26년 3월 27일 이재명 대통령 발언 : 26년</strong>…",
         "source": "ruliweb.com"
+      },
+      {
+        "title": "심리적으로 점점 무너지고 있는 이스라엘 사회 - 포텐 터짐 최신순 - 에펨코리아",
+        "link": "https://www.fmkorea.com/best/10056730077",
+        "snippet": "지난 3년 동안 약 6,400명에서 69,000명 이상으로 10배이상 폭증함. <strong>이스라엘</strong> 사회 전반에 걸쳐 심리적 붕괴가 일어나고 있으며, 장기화된…",
+        "source": "fmkorea.com"
       },
       {
         "title": "단독 정부 이스라엘에 인권 침해 책임 묻는 유엔 결의안엔 기권",
@@ -601,7 +601,7 @@
   },
   {
     "keyword": "손종원",
-    "timestamp": "2027-01-01T09:10:05.634752",
+    "timestamp": "2027-01-01T17:53:12.663898",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -619,16 +619,16 @@
         "source": "ruliweb.com"
       },
       {
-        "title": "손종원 셰프의 한식 파인다이닝",
-        "link": "https://bbs.ruliweb.com/hobby/board/300117/read/30688172",
-        "snippet": "이타닉가든에 <strong>다녀왔습니다손종원 셰프가 총괄셰프로</strong> 있는한식 다이닝이예요조선팰리스 36층에 있습니당 36층엔 한식당 이타닉가든과중식당 그레이트…",
-        "source": "ruliweb.com"
-      },
-      {
         "title": "더쿠 - 국내유명인",
         "link": "https://theqoo.net/kstar?group_srl=4037978404",
         "snippet": "번호: 15926; 제목: 손종원) <strong>오늘의 셰프님</strong> 9; 날짜: 03.21; 조회: 427 · 더쿠소개 / 이용약관 / 개인정보처리방침 / 청소년 보호정책 / 게시중단안내 / 테스트방 / 문의+신고…",
         "source": "theqoo.net"
+      },
+      {
+        "title": "손종원 셰프의 한식 파인다이닝",
+        "link": "https://bbs.ruliweb.com/hobby/board/300117/read/30688172",
+        "snippet": "이타닉가든에 <strong>다녀왔습니다손종원 셰프가 총괄셰프로</strong> 있는한식 다이닝이예요조선팰리스 36층에 있습니당 36층엔 한식당 이타닉가든과중식당 그레이트…",
+        "source": "ruliweb.com"
       },
       {
         "title": "손종원 ‘성형설’에 네티즌들 술렁…확 달라진 비주얼 보니 | 위키트리",
@@ -643,9 +643,9 @@
         "source": "fmkorea.com"
       },
       {
-        "title": "손종원 셰프가 흑백요리사2에 참여한 이유 - 포텐 터짐 최신순 - 에펨코리아",
-        "link": "https://www.fmkorea.com/best/9307006635",
-        "snippet": "[레벨:35] 갭투자 2025.12.23 22:41 <strong>손종원 매장인 라망시크레, 예약하기 어렵지않았었는데</strong> 흑백1 나오고 미슐랭 스타 매장들 인기…",
+        "title": "미쉐린 '쌍별' 손종원, 신세계 임원 '별'도 달았다 - 포텐 터짐 최신순 - 에펨코리아",
+        "link": "https://www.fmkorea.com/best/10475215229",
+        "snippet": "조선호텔앤리조트에서 두 개의 미쉐린 1스타 레스토랑을 동시에 이끄는 <strong>손종원 셰프가 신세계그룹 임원 명단에 이름을 올렸다</strong>.",
         "source": "fmkorea.com"
       },
       {
@@ -655,28 +655,28 @@
         "source": "ruliweb.com"
       },
       {
-        "title": "미쉐린 '쌍별' 손종원, 신세계 임원 '별'도 달았다 - 포텐 터짐 최신순 - 에펨코리아",
-        "link": "https://www.fmkorea.com/best/10475215229",
-        "snippet": "조선호텔앤리조트에서 두 개의 미쉐린 1스타 레스토랑을 동시에 이끄는 <strong>손종원 셰프가 신세계그룹 임원 명단에 이름을 올렸다</strong>.",
+        "title": "손종원 셰프가 흑백요리사2에 참여한 이유 - 포텐 터짐 최신순 - 에펨코리아",
+        "link": "https://www.fmkorea.com/best/9307006635",
+        "snippet": "[레벨:35] 갭투자 2025.12.23 22:41 <strong>손종원 매장인 라망시크레, 예약하기 어렵지않았었는데</strong> 흑백1 나오고 미슐랭 스타 매장들 인기…",
         "source": "fmkorea.com"
-      },
-      {
-        "title": "백수저 손종원 셰프의 한식당 이타닉가든",
-        "link": "https://m.ruliweb.com/hobby/board/300117/read/30692610",
-        "snippet": "쌍별 느좋남 <strong>손종원 셰프</strong> 식당에 · 마참내 공개된 흑백요리사2 보셨나요?",
-        "source": "ruliweb.com"
       },
       {
         "title": "흑백요리사에서 손종원이 멋있는 이유",
         "link": "https://m.ruliweb.com/community/board/300143/read/73624182",
         "snippet": "흑백요리사에서 손종원이 멋있는 이유_10.png · <strong>요리괴물 탓 안하고 자기 역할은 솔루션을 찾아야 한다며 해결 방법을 찾는게 멋짐</strong>.",
         "source": "ruliweb.com"
+      },
+      {
+        "title": "백수저 손종원 셰프의 한식당 이타닉가든",
+        "link": "https://m.ruliweb.com/hobby/board/300117/read/30692610",
+        "snippet": "쌍별 느좋남 <strong>손종원 셰프</strong> 식당에 · 마참내 공개된 흑백요리사2 보셨나요?",
+        "source": "ruliweb.com"
       }
     ]
   },
   {
     "keyword": "이재명 폴란드 정상회담",
-    "timestamp": "2027-01-01T09:10:08.073469",
+    "timestamp": "2027-01-01T17:53:15.257195",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -697,6 +697,12 @@
         "title": "李 \"폴란드 신공항 사업 등에 우리 기업 참여 요청\" - 실시간 베스트 갤러리",
         "link": "https://gall.dcinside.com/board/view/?id=dcbest&no=420835",
         "snippet": "<strong>이재명 대통령은 13일 방한한 도날드 투스크 폴란드 총리와 정상회담을 갖고</strong> &quot;양국 모두 중동전쟁이 불러온 위기에 대처하기 위해 글로벌 공급망의…",
+        "source": "dcinside.com"
+      },
+      {
+        "title": "어릴때 산 패션시계들 어떻게할까 - 시계 갤러리",
+        "link": "https://gall.dcinside.com/board/view/?id=watch&no=3287321",
+        "snippet": "방산 협력 더 확대될 것…총괄계약 안정적 이행 <strong>필요&quot;이재명 대통령은 13일 방한한 도날드 투스크 폴란드 총리와 정상회담을 갖고</strong> &quot;양국 모두…",
         "source": "dcinside.com"
       },
       {
@@ -740,12 +746,6 @@
         "link": "https://bbs.ruliweb.com/community/board/300018/read/3837200",
         "snippet": "…이날 취재진과 만난 자리에서 &#x27;G20 정상회의에서 이 대통령과 만날 계획이 있느냐&#x27;는 질문에 &quot;그렇다. 그와 만나기로 돼 있다&quot;(I am, I&#x27;m meeting him)고 답했다.",
         "source": "ruliweb.com"
-      },
-      {
-        "title": "한국 EU 공동성명 이번에 수위 쌔네... - 실시간 베스트 갤러리",
-        "link": "https://gall.dcinside.com/board/view/?id=dcbest&no=436353",
-        "snippet": "<strong>이재명</strong> 대통령은 10일(현지시간) 벨기에 브뤼셀에서 안토니우 코스타 유럽연합(EU) 정상회의 상임의장, 우르줄라 폰데어라이엔 EU 집행위원장과…",
-        "source": "dcinside.com"
       }
     ]
   }
