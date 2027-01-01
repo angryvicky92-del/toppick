@@ -1,7 +1,7 @@
 [
   {
     "keyword": "아르테미스 2호 지구 귀환",
-    "timestamp": "2027-01-01T17:52:51.740082",
+    "timestamp": "2027-01-01T23:07:57.367008",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -32,8 +32,8 @@
       },
       {
         "title": "아르테미스 2호 미션 - 특이점이 온다 마이너 갤러리",
-        "link": "https://m.dcinside.com/board/thesingularity/1082811",
-        "snippet": "마치 새총에서 발사된 돌멩이처럼 달의 강력한 중력에 자연스럽게 이끌려 반 바퀴를 돈 다음, <strong>그 탄력으로 다시 지구 방향으로 안전하게 튕겨져</strong>…",
+        "link": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1082811",
+        "snippet": "…달의 강력한 중력에 자연스럽게 이끌려 반 바퀴를 돈 다음, 그 탄력으로 다시 지구 <strong>방향으로 안전하게 튕겨져</strong> 돌아오도록 궤도가 계산되어 있기 때문입니다.",
         "source": "dcinside.com"
       },
       {
@@ -43,16 +43,16 @@
         "source": "inven.co.kr"
       },
       {
-        "title": "애들아 아르테미스2호 귀환 라이브나 보자 - 커피 마이너 갤러리",
-        "link": "https://m.dcinside.com/board/coffee/563505",
-        "snippet": "<strong>NASA’s Artemis II Crew Comes Home</strong> (Official Broadcast) · 야간 모드를 이용해 보세요 · 즐겨찾는…",
-        "source": "dcinside.com"
-      },
-      {
         "title": "[속보] 달 우주인 4명 지구 귀환 성공 ㄷㄷㄷㄷ - 포텐 터짐 화제순 - 에펨코리아",
         "link": "https://www.fmkorea.com/index.php?document_srl=9694632504&mid=best2&order_type=desc&sort_index=pop",
         "snippet": "<strong>아르테미스 2호</strong> 승무원들 · 에펨코리아 - 유머, 축구, 인터넷 방송, 게임, 풋볼매니저 종합 커뮤니티",
         "source": "fmkorea.com"
+      },
+      {
+        "title": "애들아 아르테미스2호 귀환 라이브나 보자 - 커피 마이너 갤러리",
+        "link": "https://m.dcinside.com/board/coffee/563505",
+        "snippet": "<strong>NASA’s Artemis II Crew Comes Home</strong> (Official Broadcast) · 야간 모드를 이용해 보세요 · 즐겨찾는…",
+        "source": "dcinside.com"
       },
       {
         "title": "[속보] NASA 54년만에 '달 유인 우주선' 발사 ㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷ - 포텐 터짐 최신순 - 에펨코리아",
@@ -76,7 +76,7 @@
   },
   {
     "keyword": "고유가 지원금",
-    "timestamp": "2027-01-01T17:52:54.325058",
+    "timestamp": "2027-01-01T23:07:59.863277",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -112,16 +112,16 @@
         "source": "ppomppu.co.kr"
       },
       {
-        "title": "국민 70% 대상 '고유가 피해지원금' 2차 지급 신청, 18일 개시 - 뽐뿌:사회뉴스",
-        "link": "https://m.ppomppu.co.kr/new/bbs_view.php?id=news_society&no=501030&page=832",
-        "snippet": "…금액은 지방 우대 원칙에 따라 <strong>지역별로 수도권 10만원, 비수도권 15만원, 인구감소지역 우대지원지역 20만원, 인구감소지역 특별지원지역</strong>…",
-        "source": "ppomppu.co.kr"
-      },
-      {
         "title": "고유가 지원금 완벽 정리 (+ 대상·금액·신청방법·사용처) - 수영-일반 마이너 갤러리",
         "link": "https://gall.dcinside.com/mgallery/board/view/?id=swimangel&no=62",
         "snippet": "고유가 피해지원금 완벽 정리 (+ 대상·금액·신청방법·사용처)✓ 결론 <strong>요약2026년 고유가 피해지원금 1차 신청은 4월 27일부터 시작대상은</strong>…",
         "source": "dcinside.com"
+      },
+      {
+        "title": "국민 70% 대상 '고유가 피해지원금' 2차 지급 신청, 18일 개시 - 뽐뿌:사회뉴스",
+        "link": "https://m.ppomppu.co.kr/new/bbs_view.php?id=news_society&no=501030&page=832",
+        "snippet": "…금액은 지방 우대 원칙에 따라 <strong>지역별로 수도권 10만원, 비수도권 15만원, 인구감소지역 우대지원지역 20만원, 인구감소지역 특별지원지역</strong>…",
+        "source": "ppomppu.co.kr"
       },
       {
         "title": "'고유가 지원금' 2차 신청률 60% 돌파…1·2차 누적 4조3817억 지급 - 뽐뿌:사회뉴스",
@@ -151,7 +151,7 @@
   },
   {
     "keyword": "아이유 변우석",
-    "timestamp": "2027-01-01T17:52:56.886382",
+    "timestamp": "2027-01-01T23:08:02.367886",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -211,22 +211,22 @@
         "source": "theqoo.net"
       },
       {
-        "title": "더쿠 - [단독] 아이유♥변우석, 유재석 만난다..드디어 '핑계고' 출연 성사",
-        "link": "https://theqoo.net/square/4140826591",
-        "snippet": "27일 오전 OSEN 취재 결과, 아이유와 <strong>변우석은 인기 예능이자</strong> 유재석이 이끄는 &#x27;<strong>핑계고&#x27; 출연을 확정했다</strong>. 두 사람의 출연분은 기대작 &#x27;21세기 대군부인&#x27;의 공개에 맞춰 오픈될 예정이다.",
-        "source": "theqoo.net"
-      },
-      {
         "title": "[공식] 아이유, 변우석 공식 사과문 - 실시간 베스트 갤러리",
         "link": "https://gall.dcinside.com/board/view/?id=dcbest&no=430177",
         "snippet": "…내 잘못“ 울먹거려- 관련게시물 : &#x27;대군부인&#x27; 역사 왜곡 논란에도 판매 강행…후속 조치 통해 불편최소화- <strong>변우석 사과문</strong>- &#x27;21세기 대군부",
         "source": "dcinside.com"
+      },
+      {
+        "title": "더쿠 - [단독] 아이유♥변우석, 유재석 만난다..드디어 '핑계고' 출연 성사",
+        "link": "https://theqoo.net/square/4140826591",
+        "snippet": "27일 오전 OSEN 취재 결과, 아이유와 <strong>변우석은 인기 예능이자</strong> 유재석이 이끄는 &#x27;<strong>핑계고&#x27; 출연을 확정했다</strong>. 두 사람의 출연분은 기대작 &#x27;21세기 대군부인&#x27;의 공개에 맞춰 오픈될 예정이다.",
+        "source": "theqoo.net"
       }
     ]
   },
   {
     "keyword": "이정후 첫 홈런",
-    "timestamp": "2027-01-01T17:52:59.491921",
+    "timestamp": "2027-01-01T23:08:04.880353",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -274,20 +274,14 @@
         "source": "fmkorea.com"
       },
       {
-        "title": "현지중계) 정신줄을 놓아버린 테오스카의 수비에 터진 이정후의 인사이드더파크 홈런! - 포텐 터짐 최신순 - 에펨코리아",
-        "link": "https://www.fmkorea.com/best/9828354107",
-        "snippet": "…정신줄을 놓아버린 테오스카의 수비에 터진 <strong>이정후의 인사이드더파크 홈런</strong>! 야구 - 경기영상/사진 2026.05.15 / 벨풍기강점기해방",
-        "source": "fmkorea.com"
-      },
-      {
         "title": "이정후 홈런!!! - 포텐 터짐 최신순 - 에펨코리아",
         "link": "https://www.fmkorea.com/best/8808423151",
         "snippet": "지금 보시믄 아시겠지마는 피챠가 실투를 뜬지쓰요 완즈히 가운데 몰리는 공을 놓치지 않고 갤대로 부드릅게 받아치는 모습을 볼 슈 있그든요 제가…",
         "source": "fmkorea.com"
       },
       {
-        "title": "이정후 동점 인사이드파크 홈런 ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ - 포텐 터짐 최신순 - 에펨코리아",
-        "link": "https://www.fmkorea.com/best/9828344085",
+        "title": "현지중계) 정신줄을 놓아버린 테오스카의 수비에 터진 이정후의 인사이드더파크 홈런! - 포텐 터짐 최신순 - 에펨코리아",
+        "link": "https://www.fmkorea.com/best/9828354107",
         "snippet": "…정신줄을 놓아버린 테오스카의 수비에 터진 <strong>이정후의 인사이드더파크 홈런</strong>! 야구 - 경기영상/사진 2026.05.15 / 벨풍기강점기해방",
         "source": "fmkorea.com"
       },
@@ -296,12 +290,18 @@
         "link": "https://www.fmkorea.com/best/9901887027",
         "snippet": "BEST [레벨:25] 노시환의홈런볼 2 시간 전 다들 좋은 아침입니다 오늘도 이정후가 안타를 쳤나요? 댓글로 가기 183",
         "source": "fmkorea.com"
+      },
+      {
+        "title": "이정후 동점 인사이드파크 홈런 ㅅㅅㅅㅅㅅㅅㅅㅅㅅㅅ - 포텐 터짐 최신순 - 에펨코리아",
+        "link": "https://www.fmkorea.com/best/9828344085",
+        "snippet": "…정신줄을 놓아버린 테오스카의 수비에 터진 <strong>이정후의 인사이드더파크 홈런</strong>! 야구 - 경기영상/사진 2026.05.15 / 벨풍기강점기해방",
+        "source": "fmkorea.com"
       }
     ]
   },
   {
     "keyword": "세미파이브",
-    "timestamp": "2027-01-01T17:53:02.059258",
+    "timestamp": "2027-01-01T23:08:07.413168",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -319,16 +319,16 @@
         "source": "dcinside.com"
       },
       {
-        "title": "세미파이브 eMRAM 기반 엣지 AI 반도체 상용화 추진",
-        "link": "https://bbs.ruliweb.com/news/board/300010/read/2288757",
-        "snippet": "삼성 8나노 eMRAM 공정 적용, 아시아 최초 상용 도입 2B 파라미터 온디바이스 추론 구현… AI PC·로봇 겨냥 ICY Tech PNM <strong>기술과 세미파이브 SoC 플랫폼 결합</strong>",
-        "source": "ruliweb.com"
-      },
-      {
         "title": "세미파이브 공모가 나왔네 - 공모주 청약 갤러리",
         "link": "https://gall.dcinside.com/board/view/?id=gongmozoo&no=74001",
         "snippet": "주관사 삼성증권청약일 18일 ~ 19일공모가 24,000원기관경쟁률 436.89:1의무보유확약 43.93%상장일 2025.12.29",
         "source": "dcinside.com"
+      },
+      {
+        "title": "세미파이브 eMRAM 기반 엣지 AI 반도체 상용화 추진",
+        "link": "https://bbs.ruliweb.com/news/board/300010/read/2288757",
+        "snippet": "삼성 8나노 eMRAM 공정 적용, 아시아 최초 상용 도입 2B 파라미터 온디바이스 추론 구현… AI PC·로봇 겨냥 ICY Tech PNM <strong>기술과 세미파이브 SoC 플랫폼 결합</strong>",
+        "source": "ruliweb.com"
       },
       {
         "title": "삼성 파운드리 RISC-V 코어 칩 생산 나선다 : 클리앙",
@@ -338,7 +338,7 @@
       },
       {
         "title": "세미파이브 하이퍼엑셀 데이터센터용 AI 칩 양산삼성 4나노 첫 적용",
-        "link": "https://bbs.ruliweb.com/news/board/300010/read/2293871",
+        "link": "https://bbs.ruliweb.com/mobile/board/300010/read/2293871",
         "snippet": "500㎟ 대면적 빅다이 칩 완결형 턴키 공급",
         "source": "ruliweb.com"
       },
@@ -349,16 +349,16 @@
         "source": "ruliweb.com"
       },
       {
-        "title": "[쇼미더머니]세미파이널 스포 - 힙합 - 에펨코리아",
-        "link": "https://www.fmkorea.com/3227687100",
-        "snippet": "탭: HIPHOP; 제목: <strong>[쇼미더머니]세미파이널 스포</strong> 7; 글쓴이: [레벨:21] 고환; 날짜: 20.11.28; 조회: 1만; 추천: 6",
-        "source": "fmkorea.com"
-      },
-      {
         "title": "반도체 설계에도 오픈소스 바람 분다 : 클리앙",
         "link": "https://www.clien.net/service/board/news/13712757",
         "snippet": "리스크파이브 체제를 주도하고 있는 반도체 스타트업(신생 벤처기업) 싸이파이브(SiFive)는 최근 한국지사를 별도 법인인 <strong>세미파이브(SemiFive)로 독립시켰다</strong>.",
         "source": "clien.net"
+      },
+      {
+        "title": "[쇼미더머니]세미파이널 스포 - 힙합 - 에펨코리아",
+        "link": "https://www.fmkorea.com/3227687100",
+        "snippet": "탭: HIPHOP; 제목: <strong>[쇼미더머니]세미파이널 스포</strong> 7; 글쓴이: [레벨:21] 고환; 날짜: 20.11.28; 조회: 1만; 추천: 6",
+        "source": "fmkorea.com"
       },
       {
         "title": "Smeb - 선수 정보 - 리그 오브 레전드 인벤",
@@ -376,7 +376,7 @@
   },
   {
     "keyword": "몬테네그로",
-    "timestamp": "2027-01-01T17:53:04.761934",
+    "timestamp": "2027-01-01T23:08:10.086062",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -394,6 +394,12 @@
         "source": "ruliweb.com"
       },
       {
+        "title": "마테오 몬테네그로 - 선수 DB - FC 온라인 인벤",
+        "link": "https://fifaonline4.inven.co.kr/dataninfo/player/?code=322256267",
+        "snippet": "선수 이름 · <strong>마테오 몬테네그로</strong> · <strong>M. 몬테네그로</strong> · FC 온라인 정보, FCO, 피파 온라인4, Fifa4, 뉴스, 스쿼드 시뮬레이터, 선수 정보, 팁과 노하우, 전술 상담, 개인기, 영상관…",
+        "source": "inven.co.kr"
+      },
+      {
         "title": "몬테네그로 국명의 비밀jpg",
         "link": "https://bbs.ruliweb.com/best/board/300143/read/74798171?best_tab=readcount&page=2&m=all&t=now",
         "snippet": "<strong>몬테네그로의 국명은 검은 산 이라는 뜻이다</strong> 마운트 니그로 진짜임본토에서는 츠르나 고라 라고 부르고동유럽에서는 보통 이계열로 부르는데이상하게…",
@@ -404,12 +410,6 @@
         "link": "https://gall.dcinside.com/mgallery/board/view/?id=victoria2game&no=820",
         "snippet": "<strong>독일에게 동부지방을 뺏긴 이후 회복하지 못하고 있는 프랑스이다</strong>. 산업, 군사능력이 약화되어있지만 여전히 강력한 국가중 하나이다.",
         "source": "dcinside.com"
-      },
-      {
-        "title": "마테오 몬테네그로 - 선수 DB - FC 온라인 인벤",
-        "link": "https://fifaonline4.inven.co.kr/dataninfo/player/?code=322256267",
-        "snippet": "선수 이름 · <strong>마테오 몬테네그로</strong> · <strong>M. 몬테네그로</strong> · FC 온라인 정보, FCO, 피파 온라인4, Fifa4, 뉴스, 스쿼드 시뮬레이터, 선수 정보, 팁과 노하우, 전술 상담, 개인기, 영상관…",
-        "source": "inven.co.kr"
       },
       {
         "title": "이번 업뎃으로 알아보는 몬테네그로 만화.jpg - 패러독스 인터랙티브 마이너 갤러리",
@@ -451,7 +451,7 @@
   },
   {
     "keyword": "김민석 총리 국무회의",
-    "timestamp": "2027-01-01T17:53:07.422312",
+    "timestamp": "2027-01-01T23:08:12.546317",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -499,6 +499,12 @@
         "source": "clien.net"
       },
       {
+        "title": "김민석 총리님이 총리직 사임 소감 올리셨네요 : 클리앙",
+        "link": "https://www.clien.net/service/board/park/19204857",
+        "snippet": "@그리움둘님 여당대표도 총리와 서울시장 못잖게 아니 그이상 더욱 중요한 자리죠.",
+        "source": "clien.net"
+      },
+      {
         "title": "김민석 총리 SNS 메시지 : 클리앙",
         "link": "https://www.clien.net/service/board/park/19154639",
         "snippet": "모두 참 험한 고개를 넘어왔습니다. <strong>오늘 국무회의에서 사법개혁 3법을 의결했습니다</strong>. 내란을 막아낸 국민들, 억울한 시간을 견뎌내온 관련자들, 연이은 제거시도를 이겨낸 대통령.",
@@ -511,22 +517,16 @@
         "source": "clien.net"
       },
       {
-        "title": "탄핵 앞장서면 '공천 가점', 반대하면 '징계'…김민석의 마이웨이 - 종합 정보 게시판 | 루리웹",
-        "link": "https://m.ruliweb.com/pc/board/1005/read/3844605",
-        "snippet": "&#x27;공천권&#x27; 꺼내 단일대오 노리지만…與 내부는 불만·불안·불신 확산 &quot;탄핵 밀어붙이면서 소통하자 하니 메시지 충돌&quot;…흔들리는 리더십",
-        "source": "ruliweb.com"
-      },
-      {
-        "title": "김민석 총리님이 총리직 사임 소감 올리셨네요 : 클리앙",
-        "link": "https://www.clien.net/service/board/park/19204857",
-        "snippet": "@그리움둘님 여당대표도 총리와 서울시장 못잖게 아니 그이상 더욱 중요한 자리죠.",
-        "source": "clien.net"
+        "title": "더쿠 - 인사 나누는 김민석 국무총리와 전현희 의원",
+        "link": "https://theqoo.net/politics/4221841619",
+        "snippet": "(서울=연합뉴스) 이지은 기자 = <strong>김민석</strong> 국무총리가 6·3 지방선거 사전투표 첫날인 29일 서울 영등포구 여의동 주민센터에 마련된 사전투표소에서 투표를 마친 뒤 투표소를 나서며 더불어민주당 전현희…",
+        "source": "theqoo.net"
       }
     ]
   },
   {
     "keyword": "이스라엘 인권",
-    "timestamp": "2027-01-01T17:53:10.068859",
+    "timestamp": "2027-01-01T23:08:15.103579",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -601,7 +601,7 @@
   },
   {
     "keyword": "손종원",
-    "timestamp": "2027-01-01T17:53:12.663898",
+    "timestamp": "2027-01-01T23:08:17.679167",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -676,7 +676,7 @@
   },
   {
     "keyword": "이재명 폴란드 정상회담",
-    "timestamp": "2027-01-01T17:53:15.257195",
+    "timestamp": "2027-01-01T23:08:20.243075",
     "sentiment": {
       "positive": 50,
       "negative": 50
@@ -730,16 +730,16 @@
         "source": "dcinside.com"
       },
       {
-        "title": "더쿠 - [속보] 李 대통령, 남아공·호주와 정상회담…6개월만에 정상외교 복원",
-        "link": "https://theqoo.net/square/3789095884",
-        "snippet": "대통령실에 따르면 이 대통령은 캐나다 현지 도착 후 첫 정상 외교 일정으로 남아공과 정상회담을 했다. 기사/뉴스 [속보] 李 대통령, 남아공·호주와 <strong>정상회담</strong>…6개월만에 정상외교 복원 ...",
-        "source": "theqoo.net"
-      },
-      {
         "title": "이번에 트럼프가 마이애미 회담에서 이재명한테 무슨말을 할지 궁금하군 - 정치유머 게시판 | 루리웹",
         "link": "https://bbs.ruliweb.com/community/board/300148/read/38845162",
         "snippet": "트럼프가 직접 &quot;이재명을 만나겠다&quot;고 했다는 점이 중요함. 즉 여기서 트럼프는 뭐가 됐든 간에 <strong>이재명</strong> 입으로 뭔가를 듣고야 말것이 분명함.",
         "source": "ruliweb.com"
+      },
+      {
+        "title": "더쿠 - [속보] 李 대통령, 남아공·호주와 정상회담…6개월만에 정상외교 복원",
+        "link": "https://theqoo.net/square/3789095884",
+        "snippet": "대통령실에 따르면 이 대통령은 캐나다 현지 도착 후 첫 정상 외교 일정으로 남아공과 정상회담을 했다. 기사/뉴스 [속보] 李 대통령, 남아공·호주와 <strong>정상회담</strong>…6개월만에 정상외교 복원 ...",
+        "source": "theqoo.net"
       },
       {
         "title": "트럼프 \"이재명 대통령과 만나기로 돼 있어…우린 좋은 관계\" - 사회/정치/경제 정보 | 루리웹",
